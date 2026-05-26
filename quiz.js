@@ -107,7 +107,7 @@
     }
 
     return { ...question, type: "text", correctText, body };
-  });
+  }).filter((question) => question.type === "choice");
 
   const typeLabel = {
     choice: "Выберите один ответ",
